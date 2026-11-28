@@ -1,0 +1,14 @@
+[project]
+name = "community-bridge-mcp"
+version = "1.0.0"
+description = "Emergency Assistance Funding - headless MCP server (take-home exercise)"
+requires-python = ">=3.11"
+dependencies = ["mcp==2.3.0", "pydantic==2.14.4"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

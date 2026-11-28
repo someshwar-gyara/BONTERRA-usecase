@@ -1,0 +1,4 @@
+# Direct dependencies (pinned). Full transitive lock: requirements.lock
+mcp==2.3.0
+pydantic==2.14.4
+pytest==9.2.0

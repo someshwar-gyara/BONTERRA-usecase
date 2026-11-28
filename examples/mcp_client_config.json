@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "community-bridge-caseworker": {
+      "command": "C:/path/to/BONTERRA-usecase/.venv/Scripts/python.exe",
+      "args": ["-m", "community_bridge.server"],
+      "env": { "CB_STAFF_ID": "cb-caseworker", "CB_DB_PATH": "C:/path/to/BONTERRA-usecase/data/community_bridge.db" }
+    },
+    "community-bridge-manager": {
+      "command": "C:/path/to/BONTERRA-usecase/.venv/Scripts/python.exe",
+      "args": ["-m", "community_bridge.server"],
+      "env": { "CB_STAFF_ID": "cb-manager", "CB_DB_PATH": "C:/path/to/BONTERRA-usecase/data/community_bridge.db" }
+    },
+    "community-bridge-finance": {
+      "command": "C:/path/to/BONTERRA-usecase/.venv/Scripts/python.exe",
+      "args": ["-m", "community_bridge.server"],
+      "env": { "CB_STAFF_ID": "cb-finance", "CB_DB_PATH": "C:/path/to/BONTERRA-usecase/data/community_bridge.db" }
+    }
+  }
+}
