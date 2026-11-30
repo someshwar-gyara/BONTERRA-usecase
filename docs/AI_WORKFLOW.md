@@ -5,7 +5,8 @@ instruction to build the solution. The spec was written before any code. Each st
 with evidence that does not depend on the AI's own claims.
 
 ### 1. Requirements analysis / specification
-- **Prompt context:** the full take-home PDF, plus "build the project; it should handle everything in the PDF".
+- **Prompt context:** I have attached a PDF that contains the complete take-home assignment requirements.
+Your task is to read and analyze the entire PDF carefully and build the complete project based on all the requirements specified in it.
 - **AI output:** `docs/SPEC.md` v1.0 (frozen as `SPEC_v1_initial.md`). Decisions it proposed that go beyond
   the brief: derive balances from request and payment rows instead of keeping counters
   (`available = allocation − committed − paid`); return `NOT_FOUND` rather than `FORBIDDEN` for other
